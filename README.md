@@ -144,7 +144,8 @@ Not Wallpaper Engine itself, but free and open-source live-wallpaper apps worth 
 
 - [fatihkan/wallnetic](https://github.com/fatihkan/wallnetic) - Cinematic 4K video wallpapers built with SwiftUI and Metal.
 - [jipika/WaifuX](https://github.com/jipika/WaifuX) - Wallhaven, MotionBG, and anime live wallpapers for macOS.
-- [nhiroyasu/wallpaper-play](https://github.com/nhiroyasu/wallpaper-play) - Live wallpaper app for macOS.
+- [joexk1/wallrus](https://github.com/joexk1/wallrus) - Renders Three.js scenes as interactive desktop wallpapers with adjustable camera framing and cursor parallax on Apple Silicon macOS and Linux.
+- - [nhiroyasu/wallpaper-play](https://github.com/nhiroyasu/wallpaper-play) - Live wallpaper app for macOS.
 
 ### Linux (see also)
 
